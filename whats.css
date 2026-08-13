@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#div1{
+    background-color: rgb(255, 246, 231);
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
+
+#div2{
+    background-color:  rgb(255, 246, 231);
+    width: 100%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+}
+#div3{
+    background-color:  rgb(255, 246, 231);
+    height: 13%;
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#div4{
+    background-color:  rgb(255, 246, 231);
+    width: 60%;
+    height: 38%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#div5{
+    background-color:  rgb(255, 246, 231);
+    width: 60%;
+    height: 23%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#div6{
+    background-color: rgb(255, 255, 255);
+    height: 95%;
+    width: 99%;
+    border-radius: 17px;
+    border: solid 1px;
+    display: flex;
+    align-items: center;
+}
+
+#div7{
+    background-color: white;
+    height: 97%;
+    width: 99%;
+    border-radius: 25px;
+    border: solid 1px;
+    display: flex;
+}
+
+#div8{
+    background-color: rgb(255, 246, 231);
+    height: 95%;
+    width: 99%;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    
+    flex-direction: column;
+}
+
+#button1{
+
+    background-color: rgb(95, 233, 95);
+    border: 0cap;
+    padding: 20px;
+    border-radius: 50px;
+    border: solid 1px;
+    width: 200px;
+}
+#divtopo1{
+    background-color: rgb(255, 255, 255);
+    width: 15%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    
+}
+#divtopo2{
+    background-color:  rgb(255, 255, 255);
+    height: 100%;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+#divtopo3{
+    background-color:  rgb(255, 255, 255);
+    width: 25%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+}
+#divmeio1{
+    height: 100%;
+    width: 60%;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+}
+#divmeio2{
+    height: 100%;
+    width: 40%;
+    background-color:white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
